@@ -12,18 +12,18 @@ The following code automatically updates our database and gets our data in real 
 The .onSnapshot event listener fires the first time its called and then anytime after whenever the data changes. 
 We can extract the content that the document contains by calling .data(), which will return the data as an object.
 
-`getRealtimeUpdates = function () {`
-  `docRef.onSnapshot(function (doc) {`
-    `if (doc && doc.exists) {`
-      `const myData = doc.data();`
-      `outputHeader.innerText =`
-        `'User: ' +`
-        `myData.email +`
-        `' ' +`
-        `myData.firstName +`
-        `' ' +`
-        `myData.lastName;`
-    `}`
-  `});`
-`};`
-`getRealtimeUpdates();`
+getRealtimeUpdates = function () {
+  docRef.onSnapshot(function (doc) {
+    if (doc && doc.exists) {
+      const myData = doc.data();
+      outputHeader.innerText =
+        'User: ' +
+        myData.email +
+        ' ' +
+        myData.firstName +
+        ' ' +
+        myData.lastName;
+    }
+  });
+};
+getRealtimeUpdates();
