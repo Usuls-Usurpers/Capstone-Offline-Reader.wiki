@@ -9,7 +9,7 @@ or
 `const docRef = firestore.collection('users').doc('vickie@mail.com');`
 
 The following code automatically updates our database and gets our data in real time.
-The .onSnapshot event listener fires the first time its called and then anytime after whenever the data changes. 
+The onSnapshot() event listener fires the first time its called and creates a document snapshot with the current contents of the document. Then, anytime the data changes, another call updates the snapshot.
 We can extract the content that the document contains by calling .data(), which will return the data as an object.
 
 getRealtimeUpdates = function () {
