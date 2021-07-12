@@ -1,5 +1,7 @@
 To initialize firebase, we first need to pass in the configuration object from our project database
+```
      firebase.initializeApp(firebaseConfig);
+```
 and grab a reference to firestore
      const db = firebase.firestore();`
 
