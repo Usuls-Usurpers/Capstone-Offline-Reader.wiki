@@ -12,8 +12,7 @@ After initializing Firebase, to save data to the cloud we need to enter the path
       .doc()
       .set(data);
 
-To retrieve the contents of a single document, we use get();
-
+To retrieve the contents of a document, we use the get() method on the document reference. We can retrieve and send an array of all the documents in a user's sub-collection of articles.
     const articles = await db
       .collection('users')
       .doc('userID')
