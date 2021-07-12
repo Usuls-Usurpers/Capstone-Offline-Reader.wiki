@@ -16,7 +16,7 @@ The method waitForSelector('article') waits for the div that contains all articl
 ```
 await page.waitForSelector('article');
 ```
-The following function allows us access to the DOM of a given page as if we were in the console of a browser. Here we extract information using a querySelector and add it to our data object before closing out of our browser instance.
+The following function allows us access to the DOM of a given page as if we were in the console of a browser. Here we extract information using querySelector() and add it to our data object before closing out of our browser instance.
 ```
   const article = await page.evaluate(
     () => document.querySelector('article').innerHTML
