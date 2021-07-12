@@ -7,7 +7,7 @@ To start, launch puppeteer which will define an instance of a browser which you 
 const puppeteer = require('puppeteer');
 const browser = await puppeteer.launch();
 const page = await browser.newPage();
-``
+```
 Now with a page, you could do what you would with a normal browser, for example, navigate to a URL.
 ```
 await page.goto(URL, { waitUntil: 'networkidle2' });
