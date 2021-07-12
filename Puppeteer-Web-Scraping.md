@@ -12,7 +12,7 @@ Now with a page, you could do what you would with a normal browser, for example,
 ```
 await page.goto(URL, { waitUntil: 'networkidle2' });
 ```
-The method waitForSelector('article') waits for the div that contains all article-related information to be rendered in the DOM
+The method waitForSelector('article') waits for the div that contains all article-related information to be rendered in the DOM.
 ```
 await page.waitForSelector('article');
 ```
